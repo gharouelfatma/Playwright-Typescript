@@ -1,0 +1,40 @@
+export const HomePageLocators = {
+
+  totalUsersCardLocator: "//div[contains(@class,'card')]//div[normalize-space()='Total users']",
+  acceptCookiesButtonLocator: "//button[@class='accept-btn' and normalize-space(text())='Accept all']",
+  jobsMenuLocator: "//a[@href='/JobsSidebar' and .//span[normalize-space(.)='Jobs']]",
+  candidateJobMenu: "//*[@id='main-wrapper']/div/div[4]/div/div[1]/ul/li/a",
+  jobProfileSubmenuLocator: "//div[@data-testid='tab-JobProfileList' and normalize-space(text())='Job Profile']",
+  jobRoleSubmenuLocator: "//div[@data-testid='tab-JobLists' and normalize-space(text())='Job Role']",
+  dashboardRoleTextLocator: "//*[@id='main-wrapper']/div/div[5]/div/div/div[2]/div/div[1]/div/div/div[1]/div[1]/div/div/span",
+  homePageBrandLocator: '//img[@class="brand-title"]',
+  personalityMenuLocator: "//*[@id='main-wrapper']/div/div[4]/div/div[1]/ul/li[2]/a",
+  personalitySubmenuLocator: "//a[@href='/personality-test']",
+  personalityTestResultSubmenuLocator: "//*[@id='main-wrapper']/div/div[4]/div/div[1]/ul/li[2]/ul/li[2]/a",
+  psychotechnicalTestMenuLocator: "//*[@id='main-wrapper']/div/div[4]/div/div[1]/ul/li[3]/a",
+  listOfCategoriesSubmenuLocator: "//a[normalize-space()='List of categories']",
+  listOfPsychotechnicalTestSubmenuLocator: "//div[@data-testid='tab-TestPsychotechniqueList' and normalize-space(text())='List of psychotechnical tests']",
+  testLibraryMenuLocator: "//a[@href='/LibrarySidebar' and span[text()='Test Library']]",
+  listOfCodingTestsSubmenuLocator: "//div[@data-testid='tab-TopicsByCandidate' and normalize-space(text())='List of coding tests']",
+  listOfTopicsSubmenuLocator: "//a[normalize-space()='List of Topics']",
+  mcqTechnicalTestSubmenuLocator: "//a[normalize-space()='MCQ technical test']",
+  listOfSkillsSubmenuLocator: "//div[@data-testid='tab-ListSkills' and normalize-space(text())='List of Skills']",
+  libraryOfTechnicalQuestionsMcqLocator: "//div[@data-testid='tab-ExcelTable' and normalize-space(text())='Library of Technical Questions MCQ']",
+  listOfTechnicalMcqTestsLocator: "//div[@data-testid='tab-TechQCMList' and normalize-space(text())='List of technical MCQ tests']",
+  listofTechnicalTestSubmenuLocator: "//div[@data-testid='tab-TechList' and normalize-space(text())='List of assessments']",
+  assignementMenuLocator: "//a[@href='/AssignmentSideBar' and .//span[normalize-space(.)='Assignment']]",
+  assignmentListSubmenuLocator: "//*[@id='main-wrapper']/div/div[4]/div/div[1]/ul/li[5]/ul/li[1]/a",
+  sendJobTestSubmenuLocator: "//div[@data-testid='tab-SendJobEmail' and normalize-space(text())='Invite candidate']",
+  candidatesMenuLocator: "//*[@id='main-wrapper']/div/div[4]/div/div[1]/ul/li[7]/a",
+  sendUsYourCvSubmenuLocator: "//*[@id='main-wrapper']/div/div[4]/div/div[1]/ul/li[7]/ul/li[1]/a",
+  cvsDataExtractionSubmenuLocator: "//*[@id='main-wrapper']/div/div[4]/div/div[1]/ul/li[7]/ul/li[2]/a",
+  listOfJobsSubmenuLocator: "//*[@id='main-wrapper']/div/div[4]/div/div[1]/ul/li[6]/ul/li[3]/a",
+  candidatelistOfJobsSubmenuLocator: "//*[@id='main-wrapper']/div/div[4]/div/div[1]/ul/li/ul/li[1]/a",
+  dashboardMenuLocator: "//*[@id='main-wrapper']/div/div[4]/div/div[1]/ul/li[1]/a",
+  candidatesListSubmenuLocator: "//*[@id='main-wrapper']/div/div[4]/div/div[1]/ul/li[1]/ul/li[1]/a",
+  preselectedJobOpputunitiesMenuLocator: "//*[@id='main-wrapper']/div/div[4]/div/div[1]/ul/li/ul/li[2]/a",
+
+
+};
+
+

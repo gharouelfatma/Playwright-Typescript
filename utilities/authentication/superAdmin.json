@@ -1,0 +1,14 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "http://212.132.108.203",
+      "localStorage": [
+        {
+          "name": "userDetails",
+          "value": "{\"kind\":\"identitytoolkit#VerifyPasswordResponse\",\"localId\":\"r5t0IM2pVKOa1xjNmnOaCVZxFbb2\",\"email\":\"admin@admin.admin\",\"displayName\":\"\",\"idToken\":\"eyJhbGciOiJSUzI1NiIsImtpZCI6ImYwOGU2ZTNmNzg4ZDYwMTk0MDA1ZGJiYzE5NDc0YmY5Mjg5ZDM5ZWEiLCJ0eXAiOiJKV1QifQ.eyJpc3MiOiJodHRwczovL3NlY3VyZXRva2VuLmdvb2dsZS5jb20vaGlyZWN1ZWxvY2FsIiwiYXVkIjoiaGlyZWN1ZWxvY2FsIiwiYXV0aF90aW1lIjoxNzE5MzEyNjAzLCJ1c2VyX2lkIjoicjV0MElNMnBWS09hMXhqTm1uT2FDVlp4RmJiMiIsInN1YiI6InI1dDBJTTJwVktPYTF4ak5tbk9hQ1ZaeEZiYjIiLCJpYXQiOjE3MTkzMTI2MDMsImV4cCI6MTcxOTMxNjIwMywiZW1haWwiOiJhZG1pbkBhZG1pbi5hZG1pbiIsImVtYWlsX3ZlcmlmaWVkIjp0cnVlLCJmaXJlYmFzZSI6eyJpZGVudGl0aWVzIjp7ImVtYWlsIjpbImFkbWluQGFkbWluLmFkbWluIl19LCJzaWduX2luX3Byb3ZpZGVyIjoicGFzc3dvcmQifX0.XEWcJ80LqeM--DPNlkCdK-pKigDsyzdwPQJtPOFlqBvVrv-Tyq0HH7KUq72mTQhPL6a8uJgV4TH3cRBFN1OIPM7WfX8eCzVgAZ3hqEzVQoEioQ92nVMaAAnJHb7h2c_imXq6jAAwgKSiByx_nn1vSVosaltkftxUB9JeAnFCqNHV8ZhqpUMqa0GT9LU1in59XDswq4bbSOTq5_Ldi8ykmQtLwhnl_Jz299Kz2ZBUUtnLe4i7nuVUPMl_z5L4IuV98EcO8mjhpU85_bLyz_fGyuqk7l_QmaD2IN7dilOltI2W45nE6Cvzx5cin-GemLh7C_1pGGSjmMjFYbjtcIv1tQ\",\"registered\":true,\"refreshToken\":\"AMf-vByPRPRqAzLuiY-6iQiY_J3ulyNV1WqcQ-oRTesYc3J-TpoZRqAqLnj7b5uqqsoh2M4IeJk6v6kB1jDy861vcHWB6t2riExrKZQo3m21cmQSZTxDMVrOlCDN8xzqH1DL9N9fEpE69bzRVHtFgm9Tz8_KXJ3vrfmHEK9p7_glqrp-DOY0JwiQvBcSAHjhpgbjHYFSlT-VYYwdh9KPc6DuwH2Qr_9vdA\",\"expiresIn\":\"3600\",\"userRole\":1,\"adminVerified\":1,\"datain\":0,\"expireDate\":\"2024-06-25T11:50:04.578Z\"}"
+        }
+      ]
+    }
+  ]
+}
